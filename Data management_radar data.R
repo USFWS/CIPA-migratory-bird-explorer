@@ -4,7 +4,7 @@
 ##
 # Clear environment, load packages, set working directory
 rm(list=ls())
-z<-c("birdscanR","dplyr", "fst")
+z<-c("birdscanR","dplyr", "fst", "circular")
 lapply(z, library, character.only=TRUE)
 
 
@@ -129,9 +129,9 @@ df.events.noct <- df.events[is.na(df.events$Num.of.scans)==FALSE &
                                                         # minimum length of "night" is 8 hrs
 sum(df.events.noct$Num.of.scans) == dim(df.scans.noct)[1]
 # save(df.scans.noct,file="df.scans.noct.rda")
-# load("df.scans.noct.rda")
+# load("Raw NEXRAD nocturnal scans/df.scans.noct.rda")
 # save(df.events.noct,file="df.events.noct.rda")
-# load("df.events.noct.rda")
+# load("Raw NEXRAD nocturnal scans/df.events.noct.rda")
 
 
 ###
@@ -537,7 +537,7 @@ df <- data.frame(Ordinal.date = rep(NA,31),
                  Bin.lower = c(seq(2900,0,by=-100),"sum"),
                  Reflectivity.mean = NA,
                  Reflectivity.prop = NA,
-                 Direction = NA)
+                 Direction.mean = NA)
 df.z <- df[1,]
 #
 yr.files <- list.files("Raw NEXRAD nocturnal scans/scans by year") # vector of archive names
@@ -566,12 +566,8 @@ for (i in 1:length(yr.files)){ # loop through year-specific scan data
     for (l in 1:dim(df.comp)[1]-1){
       df.comp$Reflectivity.mean[l] <- mean(sub.day[sub.day$bin_lower==df.comp$Bin.lower[l],]$linear_eta)
       df.comp$Reflectivity.prop[l] <- df.comp$Reflectivity.mean[l] / df.comp$Reflectivity.mean[31]
-      df.comp$Direction[l] <- mean(sub.day[sub.day$bin_lower==df.comp$Bin.lower[l],]$direction)}
-    #
-    dirs <- rep(NA,30)
-    for (m in 1:dim(df.comp)[1]-1) {
-      dirs[m] <- df.comp$Reflectivity.prop[m] * df.comp$Direction[m]}
-    df.comp$Direction[31] <- sum(dirs)
+      df.comp$Direction.mean[l] <- mean(circular(sub.day[sub.day$bin_lower==df.comp$Bin.lower[l],]$direction, 
+                                                 type="angles", units = "degrees", modulo = "2pi", zero = 0, rotation = "clock"))}
     #
     df.z <- rbind(df.z,df.comp)
   }
@@ -579,6 +575,11 @@ for (i in 1:length(yr.files)){ # loop through year-specific scan data
 #
 df.noct.data.all <- df.z[-1,]
 #
+df.noct.data.all$Ordinal.date <- as.numeric(df.noct.data.all$Ordinal.date)
+table(df.noct.data.all$Num.scans); quantile(df.noct.data.all$Ordinal.date)
+df.noct.data.all <- df.noct.data.all[(df.noct.data.all$Num.scans >= 48) & # complete nights only
+                       df.noct.data.all$Ordinal.date >= 91 &
+                          df.noct.data.all$Ordinal.date <= 304,] # April through October
 # write.fst(df.noct.data.all,"Processed data objects/Nocturnal_radar_data_all.fst")
 
 
