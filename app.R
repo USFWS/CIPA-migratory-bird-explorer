@@ -35,14 +35,15 @@ library(tidyr); library(terra); library(plotly); library(ggplot2); library(markd
 
 files <- list.files("Processed data objects/fast.tracks") # vector of file names
 list_tracks <- setNames(vector("list", length(files)), # empty list of file names
-                        c("Brant","Tundra Swan","King Eider", # reorder
-                          "Black Scoter","Long-tailed Duck",
-                          "Common Merganser","Hudsonian Whimbrel",
-                          "Marbled Godwit","Tufted Puffin",
-                          "Kittlitz's Murrelet","Marbled Murrelet",
-                          "Common Murre","American Herring Gull",
-                          "Glaucous-winged Gull","Cook Inlet Gull",
-                          "Iceland Gull","Red-throated Loon",
+                        c("Emperor Goose","Brant","Tundra Swan", # reorder
+                          "Steller's Eider","King Eider","Black Scoter",
+                          "Long-tailed Duck","Common Merganser","Black-bellied Plover",
+                          "Pacific Golden-Plover","Hudsonian Whimbrel","Marbled Godwit",
+                          "Short-billed Dowitcher","Long-billed Dowitcher","Lesser Yellowlegs",
+                          "Greater Yellowlegs","Red Knot","Tufted Puffin",
+                          "Kittlitz's Murrelet","Marbled Murrelet","Common Murre",
+                          "Sabine's Gull","American Herring Gull","Glaucous-winged Gull",
+                          "Cook Inlet Gull","Iceland Gull","Red-throated Loon",
                           "Yellow-billed Loon","Northern Fulmar"))
 for (i in 1:length(files)){
   list_tracks[[i]] <- read.fst(paste("Processed data objects/fast.tracks/",paste0("",files[i],""),sep=""))} # tracks: dataframe
