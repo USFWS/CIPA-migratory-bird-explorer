@@ -6,13 +6,20 @@ output: html_document
 ---
 
 # References
+**Emperor Goose**
+- Uher-Koch, BD, Schmutz, JA, Hupp, JW, Ely, CR, Douglas, DC. (2021). Tracking for Emperor Geese (*Anser Canagicus*) (ver 1.0, April 2021): U.S. Geological Survey data release. https://doi:10.5066/P9GJQ6LF
+
 **Brant**
-- Boyd, WS. Movebank study name: "Brant Geese Sean Boyd 2002". https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study1495582
-- Boyd, WS. Movebank study name: "Brant Geese Sean Boyd 2005". https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study1518377
+- Boyd, WS. Movebank study: "Brant Geese Sean Boyd 2002". https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study1495582
+- Boyd, WS. Movebank study: "Brant Geese Sean Boyd 2005". https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study1518377
 - Boyd, WS, Ward, DH, Kraege, DK, Gerick, AA. (2013). Migration patterns of Western High Arctic (Grey-belly) Brant *Branta bernicla*. *Wildfowl* 3:3-25. https://tidsskrift.dk/Wildfowl/article/view/153616
 
 **Tundra Swan**
 - Ely, CR, Terenzi, J, Tibbitts, TL, and Douglas, DC. (2020). Tracking data for Tundra Swans (*Cygnus columbianus*) (ver 1.0, January 2020): U.S. Geological Survey data release. https://doi.org/10.5066/P9KBR79C
+- Jankowski, M. Movebank study: "Idaho Bunker Hill TUSWs". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy2021208867
+
+**Steller's Eider**
+- Martin, PD, Obritschkewitsch, T, Douglas, DC. (2022). U.S. Fish and Wildlife Service tracking data for Steller's Eiders (*Polysticta stelleri*) (ver 1.0, November 2022): U.S. Geological Survey data release. https://doi:10.5066/P9ECETBG
 
 **King Eider**
 - Powell, AN, Oppel, S, and McGuire, R. (2024). Data from: Study "King Eider Alaska (UAF / USGS)". Movebank Data Repository. https://doi.org/10.5441/001/1.339
@@ -26,11 +33,34 @@ output: html_document
 **Common Merganser**
 - Petersen, MR, and Douglas, DC. (2016). Data from: Post-fledging movements of juvenile common mergansers (*Mergus merganser*) in Alaska as inferred by satellite telemetry. Movebank Data Repository. https://doi.org/10.5441/001/1.3gc013f3
 
+**Black-bellied Plover**
+- Bathrick, R. Movebank study: "Black-bellied Plover fall movement from YK Delta". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy6838908947
+
+**Pacific Golden-Plover**
+- Bathrick, R. Movebank study: "Pacific Golden-Plover southbound migration, 2024 (USFWS & UMass)". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy2192893165
+
 **Hudsonian Whimbrel**
 - Tibbitts, TL, Ruthrauff, DR, Gill, RE Jr, and Douglas, DC. (2021). Tracking data for Whimbrel (*Numenius phaeopus*) (ver 2.0, May 2021): U.S. Geological Survey data release. https://doi.org/10.5066/P978PX2X
 
 **Marbled Godwit**
 - Ruthrauff, DR, Tibbitts, TL, Gill, RE Jr, and Douglas, DC. (2019). Tracking data for Marbled Godwit (*Limosa fedoa*): U.S. Geological Survey data release. https://doi.org/10.5066/P9NORY48
+
+**Short-billed Dowitcher**
+- Bathrick, R. Movebank study: "Fall movement of Short-billed Dowitcher from the Alaska Peninsula and Cook Inlet, 2022 (USFWS & UMass)". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy2220684518
+- USFWS Migratory Birds Alaska. Movebank study: "Short-billed Dowitcher (*L. griseus caurinus*) migratory movements". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy1803419380
+
+**Long-billed Dowitcher**
+- Kwon, E, and Kempenaers, B. (2023) Lack of breeding site fidelity and mate fidelity in an enigmatic socially monogamous shorebird. *Animal Behaviour* 204:1–12. https://doi.org/10.1016/j.anbehav.2023.07.010
+
+**Lesser Yellowlegs**
+- Bathrick, R. Movebank study: "Lesser Yellowlegs fall movement from AK Peninsula and Fort Yukon". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy2865579942
+- Johnson, JA, and McDuffie, LA. (2024). U.S. Fish and Wildlife Service tracking data for Lesser Yellowlegs (*Tringa flavipes*) (ver 1.0, April 2024): U.S. Geological Survey data release. https://doi.org/10.5066/P9C7JWCC
+
+**Greater Yellowlegs**
+- Bathrick, R. Movebank study: "Greater Yellowlegs fall movement from AK Peninsula and Upper Cook Inlet". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy2865518430
+
+**Red Knot**
+- USFWS Migratory Birds Alaska. Movebank study: "Red Knot (*C. canutus roselaari*) migratory movements". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy1387406922
 
 **Tufted Puffin**
 - Hatch, SA, Meyers, PM, Mulcahy, DM, and Douglas, DC. (2020). Tracking data for Tufted Puffins (*Fratercula cirrhata*) (ver 1.0, October 2020): U.S. Geological Survey data release. https://doi.org/10.5066/P9L9EIUI
@@ -44,11 +74,14 @@ output: html_document
 **Common Murre**
 - Hatch, SA, Meyers, PM, Mulcahy, DM, and Douglas, DC. (2020). Tracking data for Common Murres (*Uria aalge*) (ver 1.0, August 2020): U.S. Geological Survey data release. https://doi.org/10.5066/P9SOW6V2
 
+**Sabine's Gull**
+- Maftei, M. Movebank study: "Sabine's Gulls in the Juan de Fuca Eddy". https://www.movebank.org/cms/webapp?gwt_fragment=page%3Dstudies%2Cpath%3Dstudy304527187
+
 **American Herring Gull, Glaucous-winged Gull, & Cook Inlet Gull**
 - Ramey, AM, Ahlstrom, CA, van Toor, ML, Woksepp, H, Chandler, JC, Reed, JA, Reeves, AB, Waldenström, J, Franklin, AB, Bonnedahl, J, and Douglas, DC. (2020). Tracking data for three large-bodied gull species and hybrids (Larus spp.) (ver 1.0, June 2020): U.S. Geological Survey data release. https://doi.org/10.5066/P9FZ4OJW
 
 **Iceland Gull**
-- Davis, SE, and Hipfner, JM. (2019). Movebank study name: "Thayer's Gulls from the Canadian High Arctic". https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study176466071
+- Davis, SE, and Hipfner, JM. (2019). Movebank study: "Thayer's Gulls from the Canadian High Arctic". https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study176466071
 
 **Red-throated Loon**
 - Uher-Koch, BD, Schmutz, JA, and Douglas, DC. (2020). Tracking data for Red-throated Loons (*Gavia stellata*): U.S. Geological Survey data release, version 2.0. https://doi.org/10.5066/F7TH8KVH
